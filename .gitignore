@@ -1,0 +1,16 @@
+# agent login files (credentials) - never commit
+**/claude-home/
+**/codex-home/
+**/.credentials.json
+**/auth.json
+
+# raw run folders (copied evidence lives in evidences/)
+runs/
+
+# OS / editor / LaTeX build files
+.DS_Store
+*.aux
+*.log
+!evidences/**/strace.log
+*.out
+*.synctex.gz
